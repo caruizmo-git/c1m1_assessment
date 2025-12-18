@@ -41,3 +41,28 @@ void main() {
 }
 
 /* Add other Implementation File Code Here */
+
+void print_statistics(int size, unsigned char *ptr) {
+}
+
+void print_array(int size, unsigned char *ptr) {
+}
+
+unsigned char find_median(int size, unsigned char *ptr) {
+}
+
+unsigned char find_mean(int size, unsigned char *ptr) {
+}
+
+unsigned char find_maximum(int size, unsigned char *ptr) {
+}
+
+unsigned char find_minimum(int size, unsigned char *ptr) {
+}
+
+void sort_array(int size, unsigned char *ptr){
+}
+
+
+
+
